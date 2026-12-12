@@ -1,10 +1,12 @@
 # New Record Linear Code over GF(7) of Dimension 7: `[91, 7, 68]_7`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25134362.svg)](https://doi.org/10.5281/zenodo.25134362)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Explicit $7 \times 91$ generator matrix, compact algebraic trace specification, and standalone exhaustive verifiers for a **new linear error-correcting code** over $\mathbb{F}_7 = \mathbb{Z}/7\mathbb{Z}$—**`[91, 7, 68]_7`**—strictly improving the 19-year-old lower bound in **Markus Grassl's `codetables.de`** (`67..73`, prior quasi-cyclic degree-13 code last modified `2007-02-05`, checked live `2026-12-12`) by **`+1`**. The parameter `[91, 7, 68]_7` is also absent from S. Cochinescu's recent preprint (`arXiv:2611.14433v2`, Nov 2026), whose $\mathbb{F}_7$ improvements are all of dimension $k = 8$.
 
-The record code is constructed by extending a **pure 3-block Projective Irreducible Quasi-Twisted (PIQT)** parent base **`[87, 7, 65]_7`** (prime block length $m = 29$, included for full mathematical reproducibility; ties Axel Kohnert's `[87, 7, 65]_7` entry in `codetables.de` and is **not** claimed as a new record) with 4 projective columns chosen via exact 2-opt circular-FFT cross-correlation over $\mathbb{P}(\mathbb{F}_7^7)$.
+The record code is constructed by extending a **pure 3-block Projective Irreducible Quasi-Twisted (PIQT)** parent base **`[87, 7, 65]_7`** (prime block length $m = 29$, included for full mathematical reproducibility; ties Axel Kohnert's `[87, 7, 65]_7` entry in `codetables.de` and is **not** claimed as a new record) with 4 explicit projective columns in $\mathbb{P}(\mathbb{F}_7^7)$.
 
 Every claimed minimum Hamming distance $d$ and exact nonzero minimum-weight multiplicity $A_d$ (divisible by $q - 1 = 6$) is **100% exhaustively verified** directly on the explicit $7 \times n$ generator matrix across **all** $7^7 - 1 = 823,542$ nonzero codewords ($137,257$ projective codewords). This code is not claimed to be globally optimal; its distance $d = 68$ remains strictly below the upper bound $73$ listed in `codetables.de`.
 
@@ -25,7 +27,7 @@ Every claimed minimum Hamming distance $d$ and exact nonzero minimum-weight mult
 
 - **Low-weight nonzero spectrum of `[87, 7, 65]_7`:** $A_{65} = 1,392$, $A_{66} = 7,482$, $A_{67} = 9,048$, $A_{68} = 14,442$, $A_{69} = 24,012$, $A_{70} = 36,018$.
 
-## 3. Algebraic Construction & Exact 2-Opt Circular-FFT Extension
+## 3. Algebraic Construction & Projective Column Extension
 
 1. **Field & Maximum-Length $\mathbb{F}_7$ LFSR Sequence:** Over $\mathbb{F}_7 = \mathbb{Z}/7\mathbb{Z}$, let $(a_t)_{t \ge 0}$ be the degree-7 linear recurrence seeded with $(0, 0, 0, 0, 0, 0, 1)$ and primitive polynomial
    $$f(X) = X^7 + 2 X^4 + 6 X^3 + 2 X^2 + 2 \in \mathbb{F}_7[X],$$
@@ -34,10 +36,10 @@ Every claimed minimum Hamming distance $d$ and exact nonzero minimum-weight mult
    Because $k = 7$ is prime, $\mathbb{F}_{7^7}$ has no intermediate subfields between $\mathbb{F}_7$ and $\mathbb{F}_{7^7}$, and the projective order factors into two primes: $P = 29 \cdot 4733$. Every 29-column cyclic block $\{(s + j \cdot 4733) \bmod P : 0 \le j < 29\}$ therefore has zero subfield degeneracy and exact orbit size 29. An exhaustive exact-violation FFT sweep across all $\lfloor 4733/2 \rfloor = 2,366$ non-trivial shift pairs $(0, s_1, s_2)$ identifies exactly 8 distinct non-isomorphic `[87, 7, 65]_7` 3-block PIQT codes, with the unique global minimum weight-65 multiplicity attained by shifts
    $$S = (0,\; 4612,\; 2471)$$
    having only $8$ minimum-weight orbits ($232$ projective / $1,392$ nonzero codewords at weight 65).
-3. **Exact 2-Opt Circular-FFT Projective Column Extension:**
+3. **Projective Column Extension:**
    Appending 4 pairwise projectively distinct columns from $\mathbb{P}(\mathbb{F}_7^7)$ at LFSR positions
    $$E = (130212,\; 68018,\; 24835,\; 73246)$$
-   (selected via circular-FFT 1-opt followed by an exact 2-opt pair solver over all $P = 137,257$ projective columns) raises the weight of every weight-65 codeword by at least $+3$, every weight-66 codeword by at least $+2$, and every weight-67 codeword by at least $+1$, yielding **`[91, 7, 68]_7`** with exact nonzero multiplicity $A_{68} = 1,332$ ($222$ projective). Every column $c \in \{0, \dots, 90\}$ of $G_{91}$ equals the exact LFSR state window $(a_{p_c}, a_{p_c+1}, \dots, a_{p_c+6})^T$ (scalar factor $1$), all 91 columns are pairwise projectively distinct, and $\operatorname{rank}_{\mathbb{F}_7}(G_{91}) = 7$.
+   raises the weight of every weight-65 codeword by at least $+3$, every weight-66 codeword by at least $+2$, and every weight-67 codeword by at least $+1$, yielding **`[91, 7, 68]_7`** with exact nonzero multiplicity $A_{68} = 1,332$ ($222$ projective). Every column $c \in \{0, \dots, 90\}$ of $G_{91}$ equals the exact LFSR state window $(a_{p_c}, a_{p_c+1}, \dots, a_{p_c+6})^T$ (scalar factor $1$), all 91 columns are pairwise projectively distinct, and $\operatorname{rank}_{\mathbb{F}_7}(G_{91}) = 7$.
 
 ## 4. Independent Verification (Pure Python, C++20, SageMath, & Magma)
 

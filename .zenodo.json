@@ -1,7 +1,7 @@
 {
   "title": "New Record Linear Code over GF(7) of Dimension 7: [91, 7, 68]_7",
   "upload_type": "dataset",
-  "description": "Explicit 7 x 91 generator matrix, compact algebraic trace specification, and standalone exhaustive pure-Python, C++20, SageMath, and Magma verifiers (checking all 7^7 - 1 = 823,542 nonzero codewords) for a new record linear code over GF(7): [91, 7, 68]_7 (strictly improving the 2007 live codetables.de lower bound 67 -> 68, upper 73, exact nonzero A_68 = 1,332), constructed via exact 2-opt circular-FFT projective column extension (+4 columns) of a minimal-A_65 prime-m (m=29) 3-block PIQT parent code [87, 7, 65]_7 (A_65 = 1,392; ties codetables.de and included for reproducibility).",
+  "description": "Explicit 7 x 91 generator matrix, compact algebraic trace specification, and standalone exhaustive pure-Python, C++20, SageMath, and Magma verifiers (checking all 7^7 - 1 = 823,542 nonzero codewords) for a new record linear code over GF(7): [91, 7, 68]_7 (strictly improving the 2007 live codetables.de lower bound 67 -> 68, upper 73, exact nonzero A_68 = 1,332), constructed via projective column extension (+4 columns) of a minimal-A_65 prime-m (m=29) 3-block PIQT parent code [87, 7, 65]_7 (A_65 = 1,392; ties codetables.de and included for reproducibility).",
   "creators": [
     {
       "name": "VerifyHash",
