@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this GF(7) linear code or generator matrix, please cite this release."
+title: "New Record Linear Code over GF(7) of Dimension 7: [91, 7, 68]_7"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/record-linear-code-gf7-k7"
+keywords:
+  - coding theory
+  - linear codes
+  - GF(7)
+  - quasi-twisted codes
+  - minimum distance
+  - codetables.de

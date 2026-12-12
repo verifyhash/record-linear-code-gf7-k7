@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "release": "125-record-linear-code-gf7-k7",
+  "field": "GF(7)",
+  "q": 7,
+  "k": 7,
+  "projective_codewords_total": 137257,
+  "nonzero_codewords_total": 823542,
+  "codetables_checked_date": "2026-12-12",
+  "codes": [
+    {
+      "slug": "gf7_n91_k7_d68",
+      "n": 91,
+      "k": 7,
+      "q": 7,
+      "d": 68,
+      "a_d_nonzero": 1332,
+      "a_d_proj": 222,
+      "is_new_record": true,
+      "codetables_lo": 67,
+      "codetables_hi": 73,
+      "improvement": 1,
+      "low_weight_spectrum_nonzero": {
+        "68": 1332,
+        "69": 4668,
+        "70": 8934,
+        "71": 12234,
+        "72": 20748,
+        "73": 31290
+      },
+      "json_file": "codes/gf7_n91_k7_d68.json",
+      "json_sha256": "60c7cc0bed8f42e9dacd2aed26122cf845f7ee9cfd9cb7e6b3ad99e598bdd80f",
+      "g_txt_file": "codes/gf7_n91_k7_d68_G.txt",
+      "g_txt_sha256": "615d47cbf125254bd2f3946981f1782d0c0e39d51e67bcd75fb2f4bf9de6ec1c"
+    },
+    {
+      "slug": "gf7_n87_k7_d65_parent",
+      "n": 87,
+      "k": 7,
+      "q": 7,
+      "d": 65,
+      "a_d_nonzero": 1392,
+      "a_d_proj": 232,
+      "is_new_record": false,
+      "codetables_lo": 65,
+      "codetables_hi": 70,
+      "improvement": 0,
+      "low_weight_spectrum_nonzero": {
+        "65": 1392,
+        "66": 7482,
+        "67": 9048,
+        "68": 14442,
+        "69": 24012,
+        "70": 36018
+      },
+      "json_file": "codes/gf7_n87_k7_d65_parent.json",
+      "json_sha256": "9c878e76a53632923f2abf7454bc4ee63a0e3a214615e2848debb210e29f6586",
+      "g_txt_file": "codes/gf7_n87_k7_d65_parent_G.txt",
+      "g_txt_sha256": "10b322b79e0f91048feac329c3bf651994deccc644f349b3a97406aaaa3d06d0"
+    }
+  ]
+}
